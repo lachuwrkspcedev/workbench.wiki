@@ -24,6 +24,6 @@ Welcome to the workbench wiki!
 
 <div align ="left">
              <a href ="https://www.youtube.com/watch?v=zWEV2aE4RMg">
-                       <img src ="https://www.youtube.com/watch?v=zWEV2aE4RMg/0.jpg" style="width:100%;">
+                       <img src ="https://img.youtube.com/vi/zWEV2aE4RMg/0.jpg" style="width:100%;">
              <a/>
 <div/>
